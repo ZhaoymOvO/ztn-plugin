@@ -1,0 +1,64 @@
+{
+  "schema": 2,
+  "id": "io.github.zhaoymovo.catppuccin",
+  "version": "1.0.0",
+  "minAppVersion": 1,
+  "name": {
+    "en": "Catppuccin color scheme",
+    "zh": "Catppuccin 颜色方案",
+    "ja": "Catppuccin カラースキーム"
+  },
+  "summary": {
+    "en": "Catppuccin color scheme for terminal",
+    "zh": "用于终端的 Catppuccin 颜色方案",
+    "ja": "ターミナルへの Catppuccin カラースキーム"
+  },
+  "description": {
+    "en": "Provides Catppuccin color schemes for the ZeroTermux-Next terminal.",
+    "zh": "为 ZeroTermux-Next 终端提供 Catppuccin 配色方案。",
+    "ja": "ZeroTermux-Next ターミナル向けの Catppuccin カラースキームを提供します。"
+  },
+  "developer": "ZhaoymOvO",
+  "license": "MPL-2.0",
+  "source": "https://github.com/zhaoymovo/ztn-plugin",
+  "contributes": {
+    "colorSchemes": [
+      {
+        "id": "catppuccin-latte",
+        "name": {
+          "en": "Catppuccin Latte (bright)",
+          "zh": "Catppuccin Latte (亮色主题)",
+          "ja": "Catppuccin Latte (明るい)"
+        },
+        "file": "colors/catppuccin-latte.json"
+      },
+      {
+        "id": "catppuccin-frappe",
+        "name": {
+          "en": "Catppuccin Frappé",
+          "zh": "Catppuccin Frappé",
+          "ja": "Catppuccin Frappé"
+        },
+        "file": "colors/catppuccin-frappe.json"
+      },
+      {
+        "id": "catppuccin-macchiato",
+        "name": {
+          "en": "Catppuccin Macchiato",
+          "zh": "Catppuccin Macchiato",
+          "ja": "Catppuccin Macchiato"
+        },
+        "file": "colors/catppuccin-macchiato.json"
+      },
+      {
+        "id": "catppuccin-mocha",
+        "name": {
+          "en": "Catppuccin Mocha",
+          "zh": "Catppuccin Mocha",
+          "ja": "Catppuccin Mocha"
+        },
+        "file": "colors/catppuccin-mocha.json"
+      }
+    ]
+  }
+}
